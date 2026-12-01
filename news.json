@@ -1,7 +1,334 @@
 {
- "updated": "2026-11-21",
+ "updated": "2026-12-01",
  "alerts": [],
  "issues": [
+  {
+   "id": "2026-12",
+   "title": "2026년 12월호",
+   "published": "2026-12-01",
+   "headline": "가을 임산물 값이 갈렸다 — 밤·대추는 약세, 감·송이는 감산, 그리고 낮아진 정책자금 문턱",
+   "urgent": [
+    {
+     "title": "임업직불금 522억원 지급 시작 — 소득요건 상향 첫 효과",
+     "what": "2026년분 19,496건·67,855ha·522억원 지급(임산물생산업 391억, 육림업 70억, 겸업 60억). 농외 종합소득 기준 3,700만→4,700만원 상향으로 132명이 처음 수령",
+     "when": "11월 말부터 지방정부별 순차 지급",
+     "meaning": "지난호에 다룬 소득요건 상향이 실제 지급으로 확인됨. 산불피해 임업인은 종사일수·판매금액 기준을 2028년까지 한시 완화",
+     "action": "본인 농외 종합소득이 4,700만원 기준 안쪽인지 2026년 귀속분으로 다시 확인",
+     "trust": "press",
+     "url": "https://www.djournal.co.kr/news/article.html?no=134749"
+    },
+    {
+     "title": "산림 정책자금 규제합리화 — 신청 거리 60km·귀산촌 자금 세대원 확대",
+     "what": "정책자금 신청 가능 거리 직선 30km→60km 이내 지역산림조합으로 확대, 귀산촌인 자금 지원대상을 세대주→세대원 1명까지 확대, 산양삼 생산용 기계장비 구입비 지원 가능",
+     "when": "2026.11.17 산림청(구미국유림관리소) 현장 홍보",
+     "meaning": "거주지와 산이 떨어진 겸업 후계자도 가까운 조합에서 자금 상담 가능. 세대원 명의 신청 길이 열림",
+     "action": "후보지·거주지 기준 60km 안 지역산림조합 목록을 뽑아 매입·시설 자금 상담 예약",
+     "trust": "gov",
+     "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789614"
+    },
+    {
+     "title": "가공·유통장비 지원 기준 완화, 신청서류 5종→2종",
+     "what": "유통차량 지원 기준 노지 10ha→3ha, 시설 3,000㎡→1,650㎡ 이상으로 완화. 지게차 적재하중 제한 2.0톤→2.5톤. 친환경 임산물 재배관리사업 서류 5종→2종",
+     "when": "2026.11.18 산림청(영주국유림관리소) 발표",
+     "meaning": "3~4ha 규모 소규모 산주도 유통차량 지원 대상이 될 수 있음",
+     "action": "매입 예정 면적(4ha 안팎)으로 가공·유통장비 지원 요건을 시·군에 확인. 불합리한 규제는 규제개혁신문고(sinmugo.kr)에 건의",
+     "trust": "gov",
+     "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789729"
+    },
+    {
+     "title": "2027 예산안 국회 처리 임박",
+     "what": "여당, 내년도 예산안 12월 2일 본회의 처리 방침(12.1 본회의 취소). 산림청 정부안 3조1,582억원(산림보전지불제 신규, 직불금 단가 인상, 종합자금 직접융자)",
+     "when": "12월 2일 전후",
+     "meaning": "매입 자금(직접융자)·직불금 단가가 확정되는 시점",
+     "action": "통과 후 산림청 확정 예산 보도자료에서 직접융자 규모·조건 확인",
+     "trust": "press",
+     "url": "https://m.news.nate.com/view/20261129n06234"
+    }
+   ],
+   "radar": [
+    {
+     "name": "마가목 6차산업 — 정선 마가팜(11월 이달의 임업인)",
+     "type": "growth",
+     "region": "국내",
+     "what": "2006년부터 임야 매입, 해발 1,000m 약 56ha에 마가목 4만 그루 이상, 연 열매 3톤 이상·매출 5,000만원 이상. 충남대와 진액 '마가동원' 개발, 차·스틱·젤리를 정선몰·스마트스토어·쿠팡으로 판매, 마가목 숲길 체험 운영",
+     "how": "고지대 산지 적합 수종 선택 → 대학 공동연구로 가공품 개발 → 온라인 직판 + 숲길 체험 결합",
+     "trust": "press",
+     "url": "https://www.newsprime.co.kr/news/article/?no=753723"
+    },
+    {
+     "name": "송이 감염묘 인공재배 — 10년 연속 수확",
+     "type": "novel",
+     "region": "국내",
+     "what": "국립산림과학원 홍천 시험지 2017년부터 10년 연속 송이 발생, 고성 산불피해지 4년 연속. 자연산 송이는 2000년대 연 390톤→2020년대 163톤(약 58%↓), 올해 공판량 전년 대비 85.6% 급감",
+     "how": "어린 소나무 뿌리에 송이균을 감염시킨 묘를 산에 옮겨 심음 → 장기(수년) 투자형. 소나무림 후보지라면 기술 이전·시범사업 여부를 국립산림과학원에 문의",
+     "trust": "gov",
+     "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789752"
+    },
+    {
+     "name": "밤·대추 — 가격 약세",
+     "type": "stable",
+     "region": "국내",
+     "what": "9월 가락시장 밤 상품 kg당 5,061원(전년 대비 17.1%↓), 10월도 약세 전망. 건대추 생산지가격 kg당 8,462원(전년 대비 31.3%↓, 평년 대비 34.0%↓), 생산량·재고 증가로 하락 전망",
+     "how": "원물 출하만으로는 가격 변동에 취약 → 저장·가공(맛밤, 대추칩·즙)이나 직거래로 출하 시기 분산. 신규 진입 작목이라면 가격 회복 추이를 몇 달 더 지켜볼 것",
+     "trust": "gov",
+     "url": "https://www.krei.re.kr/attach/observ/2026/10/02/7408d9d9-da65-452b-98ea-a99b61643559.pdf"
+    },
+    {
+     "name": "감 — 생산 14.1% 감소 전망",
+     "type": "stable",
+     "region": "국내",
+     "what": "2026년 감 생산량 전년 대비 14.1% 감소 예상(청도 -19.1%, 상주 -16.7%, 영동 -15.8%). 품질 '나쁨' 응답 48.1%. 1~9월 건조감 수출 62톤(49.1%↓)",
+     "how": "감산 해에는 곶감·감말랭이 등 가공품 단가가 지지될 가능성 → 매월 임업관측으로 곶감 소비지가격 추이 확인",
+     "trust": "gov",
+     "url": "https://krei.re.kr/attach/observ/2026/10/02/883e7e48-08ec-4011-a8e8-fbc9550812f5.pdf"
+    },
+    {
+     "name": "산양삼 임간재배 — 장비 지원 열려",
+     "type": "growth",
+     "region": "국내",
+     "what": "김천 산양삼 임업인(2020 잔대→2022 산양삼) 현장에서 도난 피해 호소. 산림청은 산양삼 생산용 기계장비 구입비 지원으로 제도 변경",
+     "how": "임간재배 작목은 도난 대비(울타리·CCTV)를 초기 비용에 포함 → 장비 구입비 지원과 정책자금 활용",
+     "trust": "gov",
+     "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789614"
+    },
+    {
+     "name": "이탈리아 알바 화이트 트러플 — 가뭄에 값 20~30%↑",
+     "type": "novel",
+     "region": "해외",
+     "what": "7~8월 폭염·가뭄으로 생산 감소·크기 축소, 알바 시장 가격 전년보다 약 20~30% 높음. 크로아티아 수확은 평년 대비 약 30% 적음(백트러플 kg당 최대 4,000유로). 지역 공동체가 공공 트러플 숲 조성·식재",
+     "how": "국내 직접 도입은 어렵지만, '기후 리스크로 희소해진 산물 → 가격 상승' 구조는 송이와 같음. 관수·차광 가능한 임간 재배지 선택이 핵심",
+     "trust": "press",
+     "url": "https://www.euronews.com/2026/11/03/the-forest-is-an-act-of-love-italys-truffle-hunters-step-in-to-save-drought-hit-harvests"
+    },
+    {
+     "name": "핀란드 야생 블루베리 — 채집가 3배",
+     "type": "novel",
+     "region": "해외",
+     "what": "채집자 매입가 리터당 1.55유로(2025)→4.50유로(2026 여름). 외국인 채집 인력 급감(태국인 123명) 영향. 중고거래 플랫폼 블루베리 판매글 약 3,000건(50%↑)",
+     "how": "산의 '채집형 임산물'(산딸기·오미자·다래 등)도 인력 부족 시 값이 뜀 → 체험형 수확(관광객이 직접 채집)으로 인력 문제와 판매를 동시에 해결",
+     "trust": "press",
+     "url": "https://italianberry.it/en/news/finland-lowbush-blueberry"
+    },
+    {
+     "name": "퀘벡 메이플 전략비축 '0'",
+     "type": "growth",
+     "region": "해외",
+     "what": "퀘벡 메이플 생산자협회 전략비축이 바닥. 퀘벡 수출 2024 +9.34%, 2025 +15.8%, 2026 1~8월 +2.48%. 미국 2026 생산 587.7만 갤런(+3%)",
+     "how": "(후속) 수액 수요가 공급을 앞지르는 흐름 → 고로쇠 수액을 시럽·가공품으로 만드는 국내 시도에 참고",
+     "trust": "press",
+     "url": "https://www.bnnbloomberg.ca/business/economics/2026/10/19/quebecs-strategic-maple-syrup-reserve-running-dry-amid-high-demand/"
+    },
+    {
+     "name": "미국 숲속 버섯 재배 2단계 연구",
+     "type": "growth",
+     "region": "해외",
+     "what": "USDA SARE가 워싱턴주립대 '숲 재배 버섯(FCM)' 2단계에 349,985달러 지원. 1단계(2022)로 태평양 북서부 17개 농가가 표고 숲재배 창업",
+     "how": "숲 그늘을 이용한 원목 표고 + 차광 하우스 신품종 시험 → 국내 원목표고 임간재배와 같은 모델, 초보 재배자 멘토링 구조 참고",
+     "trust": "gov",
+     "url": "https://projects.sare.org/sare_project/sw26-001/"
+    },
+    {
+     "name": "버몬트 야생모사 약용식물 재배",
+     "type": "growth",
+     "region": "해외",
+     "what": "SARE 농가 과제(29,999.93달러): 600에이커 숲에서 인삼·골든실·블랙코호시·램프(산마늘류)를 12개 고정 조사구로 시험, 3년간 지역 참여자 60명",
+     "how": "산마늘·산양삼처럼 숲 아래 약용·산채 재배를 '조사구 기록 + 지역 교육'으로 운영 → 체험·교육 소득 병행",
+     "trust": "gov",
+     "url": "https://projects.sare.org/sare_project/fne26-165/"
+    },
+    {
+     "name": "일본 구마모토 원목표고 디지털 재배",
+     "type": "novel",
+     "region": "해외",
+     "what": "버섯 국내 수요의 88%를 자국 생산. 원목·톱밥·연료비 급등 속 구마모토현 표고 농협이 온도·습도·조도·함수율 센서로 데이터 수집, 사례 농가는 전국 건표고 품평회 농림수산대신상 수상. 임야청은 에너지 절감 시설·자재 도입비 일부 지원",
+     "how": "주말 겸업 재배자는 원격 센서로 골목 환경 관리 → 품질 등급을 올려 단가 확보",
+     "trust": "gov",
+     "url": "https://www.rinya.maff.go.jp/j/kikaku/hakusyo/r7hakusyo/attach/pdf/jirei-20.pdf"
+    },
+    {
+     "name": "중국 구이저우 나융 — 숲 아래 버섯·약재",
+     "type": "growth",
+     "region": "해외",
+     "what": "나융현 林下经济 누적 39.62만 무, 총산값 6.2억 위안(재배 2.45억·양식 2.07억·채집가공 1.0억·숲경관 0.68억). 화쭤 임장은 2021년 이후 林下菌药 3,100무, 누적 7,720만 위안",
+     "how": "'임장+기업+선도농+농가' 협업 모델 → 국내라면 산림조합·가공업체와 계약재배로 판로 먼저 확보",
+     "trust": "press",
+     "url": "https://cj.sina.com.cn/articles/view/1650111241/625ab30902001hy66"
+    },
+    {
+     "name": "중국 산둥 '숲-버섯' 순환 모델",
+     "type": "novel",
+     "region": "해외",
+     "what": "임목 생장 단계별 작목 전환: 어린 숲엔 곡물·약재·콩, 중령림 이후엔 식용버섯·내음성 약재. 속성림 아래 대구개버섯(大球盖菇) 재배 후 폐배지를 숲에 환원",
+     "how": "조림 초기엔 햇빛 작물, 숲이 우거지면 버섯으로 전환하는 '단계별 소득 설계' → 조림 실적(육림업)과 단기소득을 함께 만드는 방법으로 응용",
+     "trust": "press",
+     "url": "https://news.10jqka.com.cn/20261116/c681873464.shtml"
+    }
+   ],
+   "programs": [
+    {
+     "title": "시·군 산림소득사업은 '전년도 여름'에 신청",
+     "body": "영광군은 2027년 산림소득사업 신청을 2026년 7월 말까지 받았음. 단기소득임산물 시설·장비 보조는 보통 전년도 하반기에 수요 신청 → 2027년 상반기에 산을 사면 2027년 여름에 2028년분을 신청하는 일정이 됨",
+     "trust": "press",
+     "url": "https://www.kpinews.kr/newsView/1065576403901844"
+    },
+    {
+     "title": "규제개혁신문고 — 임업 현장 애로 건의 창구",
+     "body": "산림청은 정책자금·장비 지원 기준을 현장 건의로 바꾸고 있음(서류 5종→2종, 유통차량 기준 완화 등). 불합리한 기준은 규제개혁신문고(www.sinmugo.kr)에 건의 가능",
+     "trust": "gov",
+     "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789729"
+    },
+    {
+     "title": "벌목은 '자격자' 작업으로 — 법령 정비 예고",
+     "body": "산림청이 11.4~17 벌목현장 특별점검. 벌목작업을 특별 안전보건교육 대상에 넣고, 산업안전보건법상 자격을 갖춘 사람이 벌목하도록 취업기준 법령 정비 계획. 직접 숲가꾸기를 하려면 관련 교육 이수 필요성이 커짐",
+     "trust": "gov",
+     "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789577"
+    }
+   ],
+   "global": [
+    {
+     "trend": "EU 산림전용방지규정(EUDR) 12월 30일 적용 개시",
+     "detail": "대·중기업 적용일 2026.12.30. 집행위는 시행 전 간소화 검토 패키지를 발표",
+     "korea": "(후속) 목재·임산물 수출 시 산지 위치·합법성 추적 자료가 필수. 산림경영계획·임업경영체 기록이 곧 '추적성 증빙'",
+     "trust": "press",
+     "url": "https://www.hoganlovells.com/en/publications/eu-deforestation-regulation-commission-publishes-simplification-package-ahead-of-december-2026"
+    },
+    {
+     "trend": "일본, 버섯 생산자재 급등에 설비·자재비 지원",
+     "detail": "원목·톱밥·연료·전기 가격 상승으로 자재 조달이 어려워져 임야청이 에너지 절감 시설과 다음 생산 자재 도입비 일부를 지원",
+     "korea": "국내 표고 재배량 감소(지난호)와 같은 흐름. 원목 확보 가능한 산주에게 기회",
+     "trust": "gov",
+     "url": "https://www.rinya.maff.go.jp/j/kikaku/hakusyo/r7hakusyo/attach/pdf/jirei-20.pdf"
+    },
+    {
+     "trend": "중국 국가임초국 '林下经济 전형사례 제2차'",
+     "detail": "후난 신화현 임하 황정 선정: 재배 12만 무 이상, 기업·합작사 435곳, 연 종합산값 22억 위안 이상, 무당 수확 3,000kg 이상, 가공기지 15곳·제품 30여 종",
+     "korea": "한 작목을 군 단위로 집적·가공하는 모델 → 국내 '임산물 생산단지 규모화' 공모와 같은 방향",
+     "trust": "press",
+     "url": "https://m.voc.com.cn/rmt/article/16282340.html"
+    }
+   ],
+   "watch": [
+    {
+     "title": "2027 산림청 예산 국회 확정",
+     "status": "12월 2일 본회의 처리 예정 — 직접융자·직불금 단가 확인"
+    },
+    {
+     "title": "벌목 자격 취업기준 법령 정비",
+     "status": "산림청·고용노동부 추진 계획 발표(11.17), 입법예고 대기"
+    },
+    {
+     "title": "산림보전지불제 세부지침",
+     "status": "예산 확정 후 발표 예상"
+    },
+    {
+     "title": "국유품종 통상실시권 2027년 1차 공고",
+     "status": "대기"
+    },
+    {
+     "title": "송이 감염묘 기술 보급",
+     "status": "국립산림과학원 시험 성공(10년 연속), 보급 방식 미정"
+    }
+   ],
+   "todo": [
+    "거주지·후보지 기준 60km 안 지역산림조합을 찾아 매입·시설 정책자금(귀산촌 자금 포함) 상담 예약",
+    "12월 2일 예산 확정 후 종합자금 직접융자 조건과 직불금 단가를 확인해 체크리스트에 반영",
+    "2027년 7월 시·군 산림소득사업(2028년분) 신청 일정을 달력에 넣고, 관심 작목 가격을 임업관측으로 점검(밤·대추 약세 주의)"
+   ],
+   "sources": [
+    {
+     "t": "외교저널, 임업직불금 522억원 지급 시작(11.25)",
+     "u": "https://www.djournal.co.kr/news/article.html?no=134749"
+    },
+    {
+     "t": "산림청, 구미국유림관리소 산양삼 현장·정책자금 개선(11.17)",
+     "u": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789614"
+    },
+    {
+     "t": "산림청, 영주국유림관리소 규제합리화(11.18)",
+     "u": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789729"
+    },
+    {
+     "t": "산림청, 송이 감염묘 10년 연속 수확(11.18)",
+     "u": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789752"
+    },
+    {
+     "t": "산림청, 벌목현장 특별점검(11.17)",
+     "u": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789577"
+    },
+    {
+     "t": "네이트뉴스, 예산안 12월 2일 처리(11.29)",
+     "u": "https://m.news.nate.com/view/20261129n06234"
+    },
+    {
+     "t": "산림청, 2027년 예산안",
+     "u": "https://www.korea.kr/news/policyNewsView.do?newsId=148971142"
+    },
+    {
+     "t": "프라임경제, 11월 이달의 임업인 마가목",
+     "u": "https://www.newsprime.co.kr/news/article/?no=753723"
+    },
+    {
+     "t": "KREI 임업관측 밤 2026.10",
+     "u": "https://www.krei.re.kr/attach/observ/2026/10/02/190b7795-eaff-441d-9d73-626a9f3ee88a.pdf"
+    },
+    {
+     "t": "KREI 임업관측 감 2026.10",
+     "u": "https://krei.re.kr/attach/observ/2026/10/02/883e7e48-08ec-4011-a8e8-fbc9550812f5.pdf"
+    },
+    {
+     "t": "KREI 임업관측 대추 2026.10",
+     "u": "https://krei.re.kr/attach/observ/2026/10/02/7408d9d9-da65-452b-98ea-a99b61643559.pdf"
+    },
+    {
+     "t": "KPI뉴스, 영광군 2027년 산림소득사업 신청",
+     "u": "https://www.kpinews.kr/newsView/1065576403901844"
+    },
+    {
+     "t": "Euronews, Italy truffle drought (11.3)",
+     "u": "https://www.euronews.com/2026/11/03/the-forest-is-an-act-of-love-italys-truffle-hunters-step-in-to-save-drought-hit-harvests"
+    },
+    {
+     "t": "Italian Berry, Finland blueberry prices (8.21)",
+     "u": "https://italianberry.it/en/news/finland-lowbush-blueberry"
+    },
+    {
+     "t": "BNN Bloomberg, Quebec maple reserve (10.19)",
+     "u": "https://www.bnnbloomberg.ca/business/economics/2026/10/19/quebecs-strategic-maple-syrup-reserve-running-dry-amid-high-demand/"
+    },
+    {
+     "t": "The Maple News, US crop 5.9M gallons",
+     "u": "https://www.themaplenews.com/story/us-crop-a-near-record-59-million-gallons/566/"
+    },
+    {
+     "t": "SARE SW26-001 Forest-cultivated mushrooms",
+     "u": "https://projects.sare.org/sare_project/sw26-001/"
+    },
+    {
+     "t": "SARE FNE26-165 Wild-simulated medicinal plants",
+     "u": "https://projects.sare.org/sare_project/fne26-165/"
+    },
+    {
+     "t": "林野庁 白書 事例 デジタル原木しいたけ",
+     "u": "https://www.rinya.maff.go.jp/j/kikaku/hakusyo/r7hakusyo/attach/pdf/jirei-20.pdf"
+    },
+    {
+     "t": "中国经营报, 贵州纳雍 林下经济(10.30)",
+     "u": "https://cj.sina.com.cn/articles/view/1650111241/625ab30902001hy66"
+    },
+    {
+     "t": "同花顺, 山东 林下菌药 间作(11.16)",
+     "u": "https://news.10jqka.com.cn/20261116/c681873464.shtml"
+    },
+    {
+     "t": "新湖南, 新化 林下黄精 典型案例",
+     "u": "https://m.voc.com.cn/rmt/article/16282340.html"
+    },
+    {
+     "t": "Hogan Lovells, EUDR simplification package",
+     "u": "https://www.hoganlovells.com/en/publications/eu-deforestation-regulation-commission-publishes-simplification-package-ahead-of-december-2026"
+    }
+   ]
+  },
   {
    "id": "2026-11b",
    "title": "2026년 11월 2호",
